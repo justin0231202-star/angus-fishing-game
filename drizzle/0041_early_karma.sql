@@ -1,0 +1,1 @@
+CREATE INDEX `idx_players_lifetime_xp` ON `players` ((fishing_xp+job_xp) DESC,`created_at`,`id`);

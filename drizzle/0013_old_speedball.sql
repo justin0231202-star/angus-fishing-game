@@ -1,0 +1,1 @@
+ALTER TABLE `dungeon_runs` ADD `choice` integer DEFAULT -1 NOT NULL;

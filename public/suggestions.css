@@ -1,0 +1,56 @@
+.suggestions-dialog {
+  width: min(680px, calc(100vw - 24px));
+  max-height: 90dvh;
+  background: #f7faf6;
+  color: var(--ink);
+  font-size: 1rem;
+  overflow-y: auto;
+}
+.suggestions-dialog [hidden] { display: none !important; }
+.suggestions-dialog h2, .suggestions-dialog h3, .suggestions-dialog h4 { margin: 0; }
+.suggestion-nav { display: flex; flex-wrap: wrap; gap: 5px; padding: 5px; margin: 18px 0; background: #e9f1ed; border-radius: 12px; }
+.suggestion-nav button { flex: 1 1 auto; min-height: 42px; border-radius: 9px; font-size: .94rem; font-weight: 700; background: transparent; }
+.suggestion-nav button[aria-pressed="true"], .suggestion-action { background: #215952; color: white; }
+.suggestion-panel, .suggestion-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.suggestion-panel, .suggestion-review { display: grid; gap: 8px; }
+.suggestions-dialog label { font-size: .94rem; font-weight: 650; }
+.suggestions-dialog input, .suggestions-dialog textarea, .suggestions-dialog select {
+  font: inherit; line-height: 1.5; padding: 8px 10px; color: var(--ink);
+  background: white; border: 1px solid #93aaa2; border-radius: 8px; min-width: 0;
+}
+.suggestions-dialog textarea { resize: vertical; }
+.suggestion-panel label:not(:first-of-type), .suggestion-review label { margin-top: 4px; }
+.suggestion-action, .suggestion-secondary, .suggestion-pager button {
+  justify-self: start; width: fit-content; font-size: .94rem; font-weight: 700;
+  line-height: 1.4; padding: 8px 14px; min-height: 40px; border-radius: 9px;
+}
+.suggestion-action { margin-top: 5px; }
+.suggestion-secondary, .suggestion-pager button { background: #e8f1ed; color: #215952; }
+.suggestions-dialog button:disabled { opacity: .55; cursor: default; }
+.suggestion-list-heading, .suggestion-top, .suggestion-pager {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+}
+.suggestion-list-heading { margin-top: 20px; }
+.suggestion-list-heading h3 { margin-right: auto; }
+#suggestionFilterLabel { display: flex; align-items: center; gap: 6px; }
+#suggestionStatus { min-height: 1.4em; font-size: .94rem; margin: 10px 0; }
+#suggestionList { display: grid; gap: 12px; }
+#suggestionRetry { margin-bottom: 12px; }
+.suggestion-card { overflow-wrap: anywhere; }
+.suggestion-top { align-items: baseline; justify-content: space-between; }
+.suggestion-top h4 { flex: 1; min-width: 110px; font-size: 1.06rem; }
+.suggestion-state { font-size: .88rem; font-weight: 750; color: #69521e; }
+.suggestion-state[data-state="approved"] { color: #235c86; }
+.suggestion-state[data-state="implemented"] { color: #196649; }
+.suggestion-state[data-state="declined"] { color: #725252; }
+.suggestion-meta { font-size: .875rem; color: #536a65; }
+.suggestion-text, .suggestion-reply { white-space: pre-wrap; line-height: 1.6; }
+.suggestion-reply { padding: 10px 12px; background: #eff6f2; border-left: 3px solid #548c80; }
+.suggestion-review { padding-top: 10px; border-top: 1px solid var(--line); }
+.suggestion-pager { justify-content: center; margin-top: 14px; }
+.suggestion-copy { margin-top: 10px; }
+.suggestion-copy textarea { display: block; width: 100%; margin-top: 8px; }
+@media (max-width: 520px) {
+  .suggestions-dialog { padding: 18px 14px; }
+  .suggestion-panel, .suggestion-card { padding: 14px; }
+}

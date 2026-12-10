@@ -1,0 +1,1 @@
+ALTER TABLE `players` ADD `pet_candy` integer DEFAULT 0 NOT NULL;

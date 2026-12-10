@@ -1,0 +1,1 @@
+CREATE INDEX `idx_players_xp_created` ON `players` (`fishing_xp`,`created_at`,`id`);

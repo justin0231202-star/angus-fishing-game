@@ -1,0 +1,1 @@
+ALTER TABLE `shots` ADD `animated` integer DEFAULT 0 NOT NULL;

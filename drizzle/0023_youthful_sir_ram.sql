@@ -1,0 +1,1 @@
+CREATE INDEX `idx_skill_events_created` ON `skill_events` (`created_at`);

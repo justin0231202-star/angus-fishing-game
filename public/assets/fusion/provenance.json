@@ -1,0 +1,46 @@
+{
+  "method": "built-in image generation",
+  "style": "single transparent hand-painted chibi stitched underwater chimera, facing left, no text",
+  "subjects": [
+    {
+      "id": "coral-shell",
+      "prompt": "Coral-shell chimera: orange white striped clownfish head fused into a turquoise turtle shell with orange coral knobs and four sea turtle flippers. Stitched joins."
+    },
+    {
+      "id": "lantern-tentacle",
+      "prompt": "Ghost-lantern chimera: luminous cyan jellyfish bell stitched atop purple octopus body with eight coiling tentacles, eerie amber eyes."
+    },
+    {
+      "id": "jaw-claw",
+      "prompt": "Jaw-claw chimera: skeletal piranha toothy head and scaled fish tail fused with red demonic crab armor and two enormous claws."
+    },
+    {
+      "id": "thunder-spine",
+      "prompt": "Thunder-spine chimera: yellow pufferfish balloon body with black sea-urchin armor spikes and blue electricity."
+    },
+    {
+      "id": "butterfly-koi",
+      "prompt": "Butterfly-koi chimera: red white koi fish body with oversized gold black butterflyfish wing-like fins."
+    },
+    {
+      "id": "lava-lantern",
+      "prompt": "Lava-lantern chimera: long dark lava eel serpentine body with glowing magma fissures and anglerfish head lure."
+    },
+    {
+      "id": "blade-lobster",
+      "prompt": "Blade-lobster chimera: blue marlin spear nose, streamlined fish tail, lobster segmented armor and enormous bladed pincers."
+    },
+    {
+      "id": "steam-shell",
+      "prompt": "Steam-shell chimera: sea turtle body and flippers, translucent glowing jellyfish dome instead of shell, steam spirals."
+    },
+    {
+      "id": "ghost-mask",
+      "prompt": "Ghost-mask chimera: pale spectral carp body, porcelain theatrical mask and several dark purple octopus tentacles."
+    },
+    {
+      "id": "chip-dragon",
+      "prompt": "Chip-dragon chimera: golden arowana dragonfish body, green circuit board hermit crab shell, antennae and little mechanical claws."
+    }
+  ]
+}

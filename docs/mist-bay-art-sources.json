@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-17",
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "id": "scene-mist-bay",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D side-view fishing game background, landscape 16:9. A mysterious mist-shrouded abandoned harbor at moonlit twilight, ghost lighthouse at far left, dark crooked piers and derelict sailing ship silhouettes at distant right, pale teal lanterns, drifting silvery mist, desaturated indigo and sea green. Beautiful polished hand-painted anime game scene, magical maritime mystery. Critical game composition: flat horizontal waterline at EXACTLY 32 percent down from top; upper 32 percent shows sky and distant shore, lower 68 percent is a cutaway view beneath transparent deep teal water. Underwater central area very open and uncluttered for moving sprites, softly lit broad gradients, subtle moonlight shafts, only shipwreck ribs and rocks along lower corners, pale seabed at bottom. No creatures, fish, players, boats in foreground, text, logos, UI, labels. Readable midtone water, not pitch black.",
+      "destination": "public/assets/scene-mist-bay.jpg",
+      "transparent": false
+    },
+    {
+      "id": "ghost-lantern-jelly",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: Ghost Lantern Jellyfish. A translucent turquoise jellyfish whose dome resembles an antique ghost lantern with warm pale gold core, two sly luminous eyes, flowing pale mint tentacles streaming left. Small nautical brass ring on the dome, three subtle purple spirit wisps contained within silhouette. Elegant spooky aquatic creature, clearly a jellyfish.",
+      "destination": "public/assets/habitats/ghost-lantern-jelly.webp",
+      "transparent": true
+    },
+    {
+      "id": "false-mask-octopus",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: False Mask Octopus. A sly deep violet octopus with eight gracefully curled tentacles tipped in teal, wearing a cracked ivory theater mask with one mischievous green eye visible through a broken edge. Small faded red ribbons and barnacle decoration. Intriguing smiling mask, readable octopus anatomy, polished high contrast.",
+      "destination": "public/assets/habitats/false-mask-octopus.webp",
+      "transparent": true
+    },
+    {
+      "id": "coffin-hermit-crab",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: Coffin Hermit Crab. A formidable dark blue hermit crab with chunky jade claws, carrying a small weathered wooden coffin as its shell, brass rivets and anchor emblem, tiny pale green spectral glow emerging between wood planks. Alert luminous amber eyes. Cartoon gothic nautical fantasy, no human remains, compact clearly readable silhouette.",
+      "destination": "public/assets/habitats/coffin-hermit-crab.webp",
+      "transparent": true
+    },
+    {
+      "id": "mist-wreck-king",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: Mist Shipwreck King, a legendary huge spectral sea turtle with a complete broken ghost sailing ship fused into its shell. Broad skeletal-looking ivory beak, fierce cyan eyes, massive dark navy flippers with ghostly teal fin edges, weathered hull, broken mast and ragged indigo sails, anchors and chains integrated into shell. Majestic single animal, not scenery, no ocean or base. Wide horizontal silhouette, head to right, powerful chibi fantasy boss, coherent entire ship-shell and creature fit canvas.",
+      "destination": "public/assets/habitats/mist-wreck-king.webp",
+      "transparent": true
+    },
+    {
+      "id": "false-mask-octopus-hostile",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: BERSERK False Mask Octopus. An enraged deep violet octopus with eight thick jagged curling tentacles with bright crimson suckers, a SHATTERED ivory theater mask revealing furious scarlet eyes and sharp cartoon teeth. Red aura highlights and dark violet spines integrated into silhouette. Dramatic hostile variant, nautical ribbon details, definitely aquatic octopus, no gore.",
+      "destination": "public/assets/hostiles/false-mask-octopus.webp",
+      "transparent": true
+    },
+    {
+      "id": "coffin-hermit-crab-hostile",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D fishing game monster sprite, single isolated creature on genuine transparent background, crisp polished anime JRPG illustration with bold readable silhouette, painterly highlights, cute but ominous, fits existing chibi aquatic fantasy monsters. Full body centered with generous transparent margins, no floor, no water, no scenery, no text, no border, no shadow outside creature. Side three-quarter swimming pose facing RIGHT. Square composition. Subject: BERSERK Coffin Hermit Crab. An enraged dark indigo hermit crab carrying a cracked weathered wooden coffin shell covered in jagged metal spikes and heavy black chains, shell bursting with sinister crimson spectral glow. Huge asymmetrical armored crimson and jade claws, furious red glowing eyes, broken brass anchor emblem. Menacing gothic nautical fantasy, no gore or human remains, compact game silhouette.",
+      "destination": "public/assets/hostiles/coffin-hermit-crab.webp",
+      "transparent": true
+    }
+  ],
+  "evolutionPrompt": "Create one transparent three-cell horizontal atlas using the corresponding base sprite as an identity reference. Keep right-facing aquatic pose, original silhouette and color palette. Growth adds armor detailing; awakened adds luminous markings; mythic adds ornate crowns/crests and fierce expression. Each full creature stays in its own cell. No labels, text, scenery or borders.",
+  "evolutionAssets": [
+    {
+      "id": "ghost-lantern-jelly",
+      "destination": "public/assets/pets/mist-ghost-lantern-jelly.webp",
+      "reference": "public/assets/habitats/ghost-lantern-jelly.webp",
+      "rects": [
+        [
+          15,
+          84,
+          369,
+          274
+        ],
+        [
+          384,
+          46,
+          384,
+          320
+        ],
+        [
+          768,
+          5,
+          384,
+          373
+        ]
+      ]
+    },
+    {
+      "id": "false-mask-octopus",
+      "destination": "public/assets/pets/mist-false-mask-octopus.webp",
+      "reference": "public/assets/habitats/false-mask-octopus.webp",
+      "rects": [
+        [
+          15,
+          28,
+          351,
+          344
+        ],
+        [
+          390,
+          12,
+          363,
+          360
+        ],
+        [
+          768,
+          5,
+          384,
+          373
+        ]
+      ]
+    },
+    {
+      "id": "coffin-hermit-crab",
+      "destination": "public/assets/pets/mist-coffin-hermit-crab.webp",
+      "reference": "public/assets/habitats/coffin-hermit-crab.webp",
+      "rects": [
+        [
+          62,
+          87,
+          264,
+          243
+        ],
+        [
+          397,
+          55,
+          327,
+          290
+        ],
+        [
+          774,
+          15,
+          373,
+          334
+        ]
+      ]
+    },
+    {
+      "id": "mist-wreck-king",
+      "destination": "public/assets/pets/mist-mist-wreck-king.webp",
+      "reference": "public/assets/habitats/mist-wreck-king.webp",
+      "rects": [
+        [
+          8,
+          6,
+          363,
+          371
+        ],
+        [
+          393,
+          6,
+          365,
+          371
+        ],
+        [
+          770,
+          3,
+          378,
+          376
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `storm_events` ADD `failed` integer DEFAULT 0 NOT NULL;

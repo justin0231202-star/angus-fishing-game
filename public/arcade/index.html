@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <script>
+    if (location.hostname === 'little-fishing-bay.justin0231202.chatgpt.site') {
+      const destination = new URL(location.href);
+      destination.host = 'angus-fishing.pages.dev';
+      location.replace(destination.href);
+    }
+  </script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080f19">
+  <meta name="description" content="Angus 釣魚日五大海怪遊樂場。雷鳴老虎機、深海賽魚、命運轉盤、龜甲尋寶與三頭骰盅。">
+  <title>海怪遊樂場 — Angus 釣魚日</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=37"><link rel="stylesheet" href="deluxe.css?v=37">
+  <link rel="preload" as="image" href="assets/dragon-palace.webp">
+  <script type="module" src="app.mjs?v=37"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#slots" aria-label="Angus 釣魚日海怪遊樂場"><span class="brand-mark">A<span>≈</span></span><span><b>Angus <em>釣魚日</em></b><small>海怪秘境 <i>ABYSS ARCADE</i></small></span></a>
+    <span class="preview-tag"><i></i>正式副本</span>
+    <div class="wallet"><span class="token-icon">T</span><span><small>你的 TOKEN</small><strong id="balance">—</strong></span></div>
+    <button id="sound" class="icon-btn" aria-label="開啟音效" title="音效關閉"></button>
+    <button id="settings" class="icon-btn" aria-label="副本設定" title="副本設定"></button>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-heading"><span>挑選你的挑戰</span><small>05 GAMES</small></div>
+      <nav id="game-nav" aria-label="海怪遊戲"></nav>
+      <div class="sidebar-bottom"><span class="lab-dot"></span><div><b>累積十萬，解鎖秘境</b><p><span id="access-note">正在讀取你的副本進度…</span></p></div></div>
+    </aside>
+    <main>
+      <div class="heading-row"><div><div class="eyebrow" id="game-eyebrow"></div><h1 id="game-title"></h1><p id="game-desc"></p></div><div class="heading-actions"><button class="subtle-btn" id="exit-game">← 返回釣場</button><button class="subtle-btn" id="sync-game">同步／重試</button><button class="subtle-btn" id="focus-mode" aria-pressed="false">⛶ 沉浸模式</button><button class="subtle-btn" id="rules-button"><span>?</span> 玩法與獎勵</button></div></div>
+      <section class="game-stage" id="stage" aria-label="遊戲區域">
+        <img class="boss-backdrop" id="boss-backdrop" alt="" src="/assets/bosses/0.webp">
+        <div class="stage-shade"></div><div class="stage-rays" aria-hidden="true"></div><div class="stage-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="stage-grid"></div><div class="stage-status"><span class="live-dot"></span><span id="stage-status">準備好了嗎？</span></div>
+        <div class="boss-caption"><small id="boss-number">BOSS 01</small><b id="boss-name">雷霆海龍</b></div>
+        <div id="game-area" class="game-area"></div>
+        <div id="result-banner" class="result-banner" aria-live="polite" role="status"></div>
+        <canvas id="fx-canvas" aria-hidden="true"></canvas>
+      </section>
+      <section class="bet-panel" aria-label="投入與開始">
+        <div class="bet-input-wrap"><label for="bet-input">本局投入 <small>TOKEN</small></label><div class="bet-input"><span class="token-icon">T</span><input id="bet-input" type="number" min="100" max="100000" step="100" value="10000" inputmode="numeric"></div></div>
+        <div class="bet-presets" aria-label="快速設定金額"><button data-bet="1000">1,000</button><button data-bet="5000">5,000</button><button data-bet="10000" class="selected">10,000</button><button data-bet="50000">50,000</button></div>
+        <div class="round-win"><small>本局領回</small><b id="round-win">0</b><span>TOKEN</span></div><button id="play" class="primary-btn"><span id="play-label">開始轉動</span><span class="play-arrow">↗</span></button>
+        <button id="cashout" class="cashout-btn" hidden>領取獎勵</button>
+      </section>
+      <div class="below-stage"><span id="game-hint"></span><span><i></i> 本局結束後可切換遊戲</span></div>
+      <div class="bottom-grid">
+        <section class="collection-card"><div class="section-title"><h2>你的龍珠</h2><button class="link-btn" id="claim-ball" hidden>領取龍珠 ↗</button><span id="ball-count">0 顆</span></div><div class="dragon-collection" id="collection"></div><p>遇上龍珠大獎，可以自己選擇星數。</p></section>
+        <section class="history-card"><div class="section-title"><h2>最近戰績</h2><span>已儲存的戰績</span></div><div id="history"></div></section>
+      </div>
+      <footer><span>Angus 釣魚日 · 海怪遊樂場</span><span>正式版 v37 · 2026.10.22</span></footer>
+    </main>
+  </div>
+  <dialog id="modal"><form method="dialog"><button class="modal-close icon-btn" aria-label="關閉">×</button></form><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

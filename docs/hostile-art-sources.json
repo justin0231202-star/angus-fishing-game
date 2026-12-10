@@ -1,0 +1,27 @@
+{
+  "generation": "Built-in image generation, identity-preserving edits of existing habitat creature sprites, transparent background, detailed living berserk variants.",
+  "creatures": [
+    "overtime-carp",
+    "meteor-crab",
+    "chip-hermit",
+    "antigravity-jelly",
+    "steam-jelly",
+    "heatsink-sailfish",
+    "surf-turtle",
+    "wafer-ray",
+    "enoki-seahorse",
+    "coconut-puffer",
+    "tofu-ray",
+    "churu-cucumber",
+    "clone-koi",
+    "tuna-hermit",
+    "brush-urchin",
+    "sharingan-octopus",
+    "paper-butterfly",
+    "towel-octopus",
+    "skeleton-piranha",
+    "rubber-duckfish",
+    "ghost-carp",
+    "devil-crab"
+  ]
+}

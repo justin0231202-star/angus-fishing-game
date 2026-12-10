@@ -1,0 +1,1 @@
+export function petPose(pet,now){const seed=[...pet.id].reduce((s,c)=>s+c.charCodeAt(0),0),t=now/1000;return {x:Math.max(.07,Math.min(.93,pet.boatX+Math.sin(t*.7+seed)*.09)),y:.55+Math.sin(t*.8+seed)*.045,dir:Math.cos(t*.7+seed)>=0?1:-1};}

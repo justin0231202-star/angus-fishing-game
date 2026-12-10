@@ -1,0 +1,1 @@
+ALTER TABLE `players` ADD `ball_master` integer DEFAULT 0 NOT NULL;

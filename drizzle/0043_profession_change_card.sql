@@ -1,0 +1,1 @@
+ALTER TABLE `players` ADD `profession_change_cards` integer DEFAULT 0 NOT NULL;
